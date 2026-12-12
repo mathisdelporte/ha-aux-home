@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to AUX Home",
+        "description": "Enter the email and password of the AUX Home guest account shared with your air conditioners.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not log in to AUX cloud. Check the credentials and country routing.",
+      "no_devices": "No shared AUX air conditioners were found.",
+      "unknown": "Unexpected error. Check the Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This AUX Home account is already configured."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "domain": "aux_home",
+  "name": "AUX Home",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/GijsZwegers/com.zwegersit.auxairco",
+  "iot_class": "cloud_polling",
+  "requirements": ["cryptography>=42.0.0"],
+  "version": "0.1.0"
+}
